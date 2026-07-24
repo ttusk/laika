@@ -387,7 +387,7 @@ Os ambientes de testes (\sandbox{}) mantidos pelas grandes instituições bancá
 \section{Metodologia de identificação do problema}
 \label{sec:metodologia_identificacao}
 
-A constatação e o mapeamento desta necessidade fundamentaram-se em três pilares metodológicos de investigação:
+A constatação e o mapeamento desta necessidade fundamentaram-se em dois pilares metodológicos de investigação:
 
 \begin{enumerate}
     \item{Análise de comportamento em comunidades de desenvolvedores:} mapeamento de tópicos recorrentes e dúvidas frequentes, onde programadores iniciantes relatam recorrentemente a impossibilidade de testar chamadas FAPI sem credenciais institucionais;
@@ -398,6 +398,20 @@ A constatação e o mapeamento desta necessidade fundamentaram-se em três pilar
 \label{sec:publico_alvo}
 
 O público impactado e atendido pelas soluções da Jataí divide-se em três segmentos bem delimitados, apresentados na Tabela~\ref{tab:publico_alvo}.
+
+\begin{table}[htbp]
+\centering
+\caption{Segmentação e necessidades do público-alvo.}
+\label{tab:publico_alvo}
+\begin{tabularx}{\textwidth}{|p{4cm}|Y|Y|}
+\hline
+\textbf{Grupo do Público-Alvo} & \textbf{Perfil do Usuário Principal} & \textbf{Necessidade} \\ \hline
+Estudantes e Pesquisadores & Alunos de graduação, pós-graduação e docentes de TI. & Acesso gratuito e simplificado a \textit{sandboxes} locais para TCCs e disciplinas práticas. \\ \hline
+Desenvolvedores Autônomos/Iniciantes & Programadores em transição de carreira ou criando portfólio. & Documentação clara, execução sem custo via \textit{Docker} e baixo tempo para a primeira requisição. \\ \hline
+\textit{Startups} / \textit{Early-Stage Fintechs} & Pequenas equipes de produto em fase de ideação/validação. & Validação rápida de protótipos e testes de carga/falhas sem depender de contratos bancários. \\ \hline
+\end{tabularx}
+\legend{Fonte: Elaborado pelos autores (2026).}
+\end{table}
 
 \chapter{Problema da Comunidade}
 O crescimento do ecossistema de Open Finance e a expansão das soluções financeiras digitais têm aumentado a demanda por profissionais capazes de desenvolver integrações com APIs bancárias, sistemas de pagamento e mecanismos de autenticação seguros.
@@ -1942,7 +1956,7 @@ A Figura~\ref{fig:grafico_gantt} ilustra o Gráfico de Gantt do projeto, mapeand
     title label font=\bfseries\footnotesize,
     bar/.style={fill=blue!60, draw=blue!80},
     bar height=0.5,
-    group right peaktip width=0.15
+    group right peak width=0.15
 ]{1}{21}
     % Cabeçalho de Datas (21 dias: 03/07 a 24/07)
     \gantttitle{Semana 1 (03-09/07)}{7}
