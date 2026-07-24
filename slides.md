@@ -9,12 +9,22 @@ theme:
   path: themes/solarized-light.yaml
 ---
 
+Apresentação
+===
+
+- BACEN buscava tomar alguma iniciativa diante do movimento global em direção à integração financeira
+
+- Fenômeno principalmente observado no Reino Unido (Open Finance Brasil, Open Banking no Mundo 2019)
+
+- O Open Finance é fruto de uma colaboração entre BACEN com o mercado financeiro
+
+<!-- end_slide -->
 
 > "Essa iniciativa tem como objetivo aumentar a eficiência no mercado de crédito e de pagamentos no Brasil, mediante a promoção de ambiente de negócio mais inclusivo e competitivo, preservando a segurança do sistema financeiro e a proteção dos consumidores."
 
 (Banco Central do Brasil, 2019)
 
-- Segundo o BACEN, mais de 116 bilhões de pessoas deram autorização para o compartilhamento de seus dados através do Open Finance entre instituições financeiras
+- Segundo o BACEN, mais de 116 milhões de pessoas deram autorização para o compartilhamento de seus dados através do Open Finance entre instituições financeiras
 
 - O conhecimento a respeito do funcionamento dessa tecnologia continua muito restrita à bancários e programadores já experientes
 
