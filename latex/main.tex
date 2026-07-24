@@ -387,7 +387,7 @@ Os ambientes de testes (\sandbox{}) mantidos pelas grandes instituições bancá
 \section{Metodologia de identificação do problema}
 \label{sec:metodologia_identificacao}
 
-A constatação e o mapeamento desta necessidade fundamentaram-se em dois pilares metodológicos de investigação:
+A constatação e o mapeamento desta necessidade fundamentaram-se em três pilares metodológicos de investigação:
 
 \begin{enumerate}
     \item{Análise de comportamento em comunidades de desenvolvedores:} mapeamento de tópicos recorrentes e dúvidas frequentes, onde programadores iniciantes relatam recorrentemente a impossibilidade de testar chamadas FAPI sem credenciais institucionais;
@@ -397,41 +397,40 @@ A constatação e o mapeamento desta necessidade fundamentaram-se em dois pilare
 \section{Caracterização do público-alvo}
 \label{sec:publico_alvo}
 
-O público impactado e atendido pelas soluções da Jataí divide-se em três segmentos bem delimitados, apresentados na Tabela~\ref{tab:publico_alvo}.
+O público impactado e atendido pelas soluções da Jataí divide-se em dois segmentos bem delimitados, apresentados na Tabela~\ref{tab:publico_alvo}.
 
 \begin{table}[htbp]
 \centering
 \caption{Segmentação e necessidades do público-alvo.}
 \label{tab:publico_alvo}
-\begin{tabularx}{\textwidth}{|p{4cm}|Y|Y|}
+\begin{tabular}{|p{4.5cm}|p{5cm}|p{5cm}|}
 \hline
-\textbf{Grupo do Público-Alvo} & \textbf{Perfil do Usuário Principal} & \textbf{Necessidade} \\ \hline
-Estudantes e Pesquisadores & Alunos de graduação, pós-graduação e docentes de TI. & Acesso gratuito e simplificado a \textit{sandboxes} locais para TCCs e disciplinas práticas. \\ \hline
-Desenvolvedores Autônomos/Iniciantes & Programadores em transição de carreira ou criando portfólio. & Documentação clara, execução sem custo via \textit{Docker} e baixo tempo para a primeira requisição. \\ \hline
-\textit{Startups} / \textit{Early-Stage Fintechs} & Pequenas equipes de produto em fase de ideação/validação. & Validação rápida de protótipos e testes de carga/falhas sem depender de contratos bancários. \\ \hline
-\end{tabularx}
+\textbf{Grupo do Público-Alvo} & \textbf{Perfil do Usuário} & \textbf{Principal Necessidade} \\ \hline
+\textbf{Estudantes e Pesquisadores} & Alunos de graduação, pós-graduação e docentes de TI. & Acesso gratuito e simplificado a \textit{sandboxes} locais para TCCs e disciplinas práticas. \\ \hline
+\textbf{Desenvolvedores Autônomos / Iniciantes} & Programadores em transição de carreira ou criando portfólio. & Documentação clara, execução sem custo via Docker e baixo tempo para a primeira requisição. \\ \hline
+\textbf{Startups / Early-Stage \textit{Fintechs}} & Pequenas equipes de produto em fase de ideação/validação. & Validação rápida de protótipos e testes de carga/falhas sem depender de contratos bancários. \\ \hline
+\end{tabular}
 \legend{Fonte: Elaborado pelos autores (2026).}
 \end{table}
 
-\chapter{Problema da Comunidade}
-O crescimento do ecossistema de Open Finance e a expansão das soluções financeiras digitais têm aumentado a demanda por profissionais capazes de desenvolver integrações com APIs bancárias, sistemas de pagamento e mecanismos de autenticação seguros.
-A identificação dessa necessidade baseou-se no mapeamento do cenário atual de desenvolvimento de software, no qual os ecossistemas bancários proprietários exigem certificações onerosas, chaves de acesso restritas e infraestruturas robustas apenas para a validação inicial de conceitos computacionais. 
-O impacto desse problema reflete-se diretamente no sufocamento da inovação tecnológica local, limitando o surgimento de novas soluções financeiras inclusivas devido à escassez de ferramentas de simulação gratuitas ou de baixo custo para o público técnico.
+\section{Impacto do problema na comunidade}
+\label{sec:impacto_problema}
 
-Embora diversos bancos e fintechs ofereçam ambientes \sandbox{} para desenvolvedores, esses ambientes são geralmente voltados para a integração com sistemas de produção, exigindo credenciais específicas, dados reais (ou dados de teste específicos) e conformidade regulatória. Isso cria barreiras significativas para estudantes, 
-desenvolvedores iniciantes e pequenas startups que buscam aprender, experimentar e validar protótipos sem riscos financeiros ou legais.
+A persistência dessas barreiras tecnológicas gera impactos negativos em três dimensões principais:
 
-Como consequência, muitos estudantes restringem seu aprendizado aos conceitos teóricos ou utilizam APIs simuladas de propósito geral, que não reproduzem o comportamento de um sistema financeiro real.
-Essa lacuna de conhecimento prático limita as oportunidades de aprendizado e aumenta a barreira de entrada para profissionais interessados em atuar no desenvolvimento de aplicações para o ecossistema financeiro digital.
-% Escreva aqui o problema da comunidade.
+\subsection{Impacto educacional}
+Aprofunda o descompasso entre o ensino universitário tradicional e as exigências do mercado de trabalho financeiro. Os graduandos ingressam no mercado de trabalho sem vivência prática em protocolos modernos de segurança e comunicação bancária, aumentando o tempo e o custo de treinamento nas empresas.
 
-\chapter{Solução Proposta}
-Nossa solução propõe a criação de uma plataforma voltada à educação em tecnologias de integração financeira, com foco no Open Finance. A Jataí oferecerá um conjunto de produtos e serviços que permitirão aos estudantes, desenvolvedores iniciantes e pequenas startups acessar ambientes de teste simulados, consumir APIs financeiras fictícias, experimentar fluxos de autenticação e autorização, 
-gerar dados financeiros sintéticos e validar protótipos sem depender de dados bancários reais ou de integrações com sistemas de produção.
+\subsection{Impacto econômico}
+Pequenas \textit{startups} e desenvolvedores independentes ficam impossibilitados de criar e testar novas soluções financeiras inclusivas devido aos custos iniciais de infraestrutura. Isso pode concentrar a inovação tecnológica apenas em grandes corporações com capacidade financeira para arcar com ambientes de homologação caros.
 
-A plataforma será desenvolvida e mantida por uma empresa júnior, permitindo que estudantes e desenvolvedores tenham acesso a um ambiente de experimentação semelhante ao encontrado em instituições financeiras, porém sem a necessidade de utilizar dados reais ou atender às exigências regulatórias presentes em ambientes de produção.
+\subsection{Impacto tecnológico e de segurança}
+A falta de ferramentas acessíveis para simulação de testes de estresse e injeção de falhas leva ao surgimento de softwares com baixa resiliência técnica, vulneráveis a instabilidades quando submetidos a volumetrias reais do mercado.
 
-A plataforma inclui uma abordagem de hospedagem liver, onde o usuário poderá optar por utilizar a versão hospedada em nuvem na versão PRO ou executar a solução localmente (\textit{self-hosted})
+\chapter{Solução proposta}
+\label{cap:solucao_proposta}
+
+A Jataí propõe a criação de um ecossistema integrado de simuladores e ferramentas computacionais voltado à formação técnica e ao desenvolvimento prático em \openfinance{}. A solução opera como um hub educacional de infraestrutura lógica, permitindo que os usuários construam, experimentem e validem integrações complexas de APIs financeiras sem riscos legais, barreiras burocráticas ou custos com certificações corporativas.
 
 A plataforma adota um modelo de implantação híbrido e flexível:
 \begin{itemize}
@@ -493,13 +492,21 @@ Os benefícios proporcionados pela solução da Jataí variam de acordo com o pe
     \item{Para startups e fintechs:} economia de até $70\%$ nos custos de infraestrutura de homologação, possibilitando a realização de testes de estresse antes da contratação de instâncias pagas em nuvem.
 \end{itemize}
 
-\section{Benefícios esperados}
-\begin{itemize}
-  \item Ampliar o acesso ao aprendizado prático de integrações financeiras, reduzindo barreiras técnicas, financeiras e regulatórias para estudantes e desenvolvedores iniciantes.
-  \item Estimular inovações tecnológicas no ecossistema financeiro a longo prazo, incentivando novas soluções inclusivas e criativas.
-  \item Fortalecimento da formação acadêmica em tecnologia da informação.
-  \item Promover a colaboração da comunidade tecnológica, incentivando a troca de conhecimento, experiências e boas práticas entre estudantes, desenvolvedores e profissionais do setor financeiro.
-\end{itemize}
+\section{Como a empresa ajudará a comunidade}
+\label{sec:ajuda_comunidade}
+
+Como associação civil sem fins lucrativos e empresa júnior universitária, a Jataí exercerá seu papel comunitário por meio de quatro eixos de atuação social:
+
+\begin{enumerate}
+    \item{Democratização tecnológica:} manutenção permanente de uma versão Open Source e gratuita da plataforma, garantindo equidade no acesso ao conhecimento técnico de ponta;
+    \item{Formação discente:} capacitação prática dos estudantes universitários em tecnologias altamente demandadas pelo mercado global (Java/Spring Boot, Docker, Kubernetes e FAPI);
+    \item{Inclusão digital e eventos abertos:} realização de minicursos e hackathons gratuitos voltados para a comunidade externa e estudantes de baixa renda.
+\end{enumerate}
+
+\chapter{Planejamento estratégico}
+\label{cap:planejamento_estrategico}
+
+O planejamento da Jataí organiza-se em três níveis de gestão — estratégico, tático e operacional —, alinhando sua missão educacional com a sustentabilidade técnica e financeira de suas operações como Empresa Júnior.
 
 \section{Nível estratégico}
 \label{sec:nivel_estrategico}
@@ -1076,7 +1083,7 @@ Em substituição às redes sociais, a visibilidade da marca e a captação de u
 \section{Site}
 \label{sec:site_oficial}
 
-O Site Oficial da Jataí (\url{https://ttusk.github.io/jatai}) atua como a vitrine instrucional e o portal de documentação interativa da plataforma. A aplicação foi projetada como uma \textit{landing page} de página única (single-page application com roteamento estático) focada em entregar uma experiência sem atritos (zero friction) para desenvolvedores. Por se tratar de uma demonstração educacional, a plataforma não exige cadastro ou criação de conta.
+O Site Oficial da Jataí (\url{https://github.com/ttusk/jatai}) atua como a vitrine instrucional e o portal de documentação interativa da plataforma. A aplicação foi projetada como uma \textit{landing page} de página única (single-page application com roteamento estático) focada em entregar uma experiência sem atritos (zero friction) para desenvolvedores. Por se tratar de uma demonstração educacional, a plataforma não exige cadastro ou criação de conta.
 
 \subsection{Arquitetura}
 O portal é organizado em seções funcionais ancoradas no menu de navegação superior (\texttt{\#inicio}, \texttt{\#playground} e \texttt{\#sdk}), complementadas por páginas estáticas de conformidade e privacidade, conforme ilustrado na Figura~\ref{fig:site_arquitetura}:

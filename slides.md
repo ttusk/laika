@@ -30,6 +30,16 @@ Apresentação
 
 <!-- end_slide -->
 
+Problema da comunidade
+===
+
+- Demanda crescente por profissionais com domínio prático de APIs bancárias, autenticação FAPI e sistemas de alta disponibilidade
+- *Sandboxes* de bancos e *fintechs* não têm finalidade didática — exigem credenciais, CNPJ e conformidade regulatória
+- Estudantes e devs iniciantes limitam-se à teoria ou usam simuladores genéricos que não reproduzem o comportamento do SFN
+- Barreira de entrada sufoca a inovação e limita o surgimento de novas soluções financeiras inclusivas
+
+<!-- end_slide -->
+
 Proposta da empresa
 ===
 
@@ -44,6 +54,8 @@ Proposta da empresa
 
 Caracterização
 ===
+
+![logo](latex/figuras/logo_jatai.png)
 
 # Ramo
 
@@ -103,5 +115,103 @@ Plano de divulgação
 - Campus Party & eventos de tecnologias
 - Oficinas de extensão dentro da IES
 - Hackatons
+
+<!-- end_slide -->
+
+Estrutura organizacional
+===
+
+![organograma](latex/figuras/organograma_jatai.png)
+
+- Governança enxuta (*Lean Governance*) em três níveis hierárquicos
+
+# Estratégico
+- Direção Geral (Leonardo Brito): parcerias institucionais, visão de longo prazo, representação formal
+
+# Tático
+- Coordenação de Operações, QA e Riscos (Luiz Gustavo): prazos, qualidade, mitigação de riscos
+
+# Operacional
+- Engenharia de Desenvolvimento (Karoline Costa): arquitetura, APIs, CI/CD, testes e documentação
+
+- Matriz RACI garante segregação clara de responsabilidades entre os níveis
+
+<!-- end_slide -->
+
+Plano operacional
+===
+
+![fluxo de atendimento](latex/figuras/fluxograma_atendimento.png)
+
+# Execução dos serviços
+- Três frentes: runtime em nuvem (SaaS), distribuição *self-hosted* via Docker/GitHub e suporte N1/N2
+
+# Atendimento
+- APIs disponíveis 24/7 (manutenção sexta 14h-16h); suporte humano seg-sex 14h-16h
+- SLA: primeira resposta em até 12h úteis (Pro) ou 4h (Advanced)
+
+# Infraestrutura
+- Operação remota, sem sede física; servidores AWS *sa-east-1*
+- Stack: Node.js/TypeScript, PostgreSQL, Redis, Docker, OpenTelemetry, Grafana
+
+<!-- end_slide -->
+
+Tecnologia e Inovação
+===
+
+# Gestão
+- Metodologia Scrumban: sprints quinzenais, standups e OKRs trimestrais
+
+# Inovação tecnológica
+- Geração estocástica de dados sintéticos (LGPD-*safe) e injeção de falhas (*Chaos Engineering*)
+
+# Inovação no modelo de negócios
+- *Freemium* híbrido com *Time to First Hello World* < 5 min e documentação OpenAPI interativa
+
+# Inovação social
+- Formação prática em FAPI-1, OpenID Connect e sistemas distribuídos — ponte entre universidade e mercado
+
+<!-- end_slide -->
+
+Plano financeiro
+===
+
+- Capital inicial: **R$ 2.500** (legalização, infraestrutura, software, reserva de contingência)
+- Custos fixos: **R$ 280/mês**; política de endividamento zero
+- *Break-even* com apenas **12 assinantes** pagantes (Ticket médio: R$ 29,90)
+- Receita na maturidade: **R$ 2.093/mês**; superávit de **R$ 1.372/mês** — reinvestido integralmente
+- Modelo *Freemium*: Gratuito (self-hosted), Pro (R$ 19,90/mês), Advanced (R$ 89,90/mês)
+
+<!-- end_slide -->
+
+Aspectos legais
+===
+
+- Associação civil sem fins lucrativos — Lei nº 13.267/2016 (Lei das Empresas Juniores)
+- Isenta de regulação BACEN: não realiza liquidação financeira real, não custodia valores
+- *Privacy by Design*: dados 100% sintéticos (Jataí DataGen), imunes ao escopo sancionador da LGPD
+- Código *open source* (MIT/Apache 2.0); marca ``Jataí`` e logotipo com registro no INPI
+- Membros atuam sob regime de trabalho voluntário (Lei nº 9.608/98)
+
+<!-- end_slide -->
+
+Gestão da qualidade
+===
+
+- Monitoramento contínuo: CSAT pós-chamado, NPS trimestral e métricas de DX (*Time to First Hello World*)
+- KPIs: uptime ≥ 99,5%, latência p95 < 200ms, cobertura de testes ≥ 85%, CSAT ≥ 4,5/5
+- Ciclo PDCA integrado às sprints quinzenais
+- Gestão de incidentes por severidade: P1 (crítica, resposta em 1h), P2 (alta, 4h), P3 (moderada, 12h)
+- *Post-mortem* e análise de causa raiz (5 Porquês) obrigatórios para incidentes P1
+
+<!-- end_slide -->
+
+Resultados esperados
+===
+
+- Projeção de impacto: **435** pessoas/entidades no Ano 1 → **2.460** no Ano 3
+- Aceleração do *time-to-market* para *fintechs* e redução de ~70% nos custos de P&D
+- Fomento à pesquisa aplicada (TCCs, artigos) em engenharia de resiliência e dados sintéticos
+- Posicionamento da EJ como referência em *Deep Tech* no Movimento Empresa Júnior
 
 <!-- end_slide -->
